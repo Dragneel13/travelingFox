@@ -1,0 +1,14 @@
+backend/.env
+frontend/.env.local
+*.log
+firebase-debug.log
+backend/*firebase-admin*.json
+backend/*service-account*.json
+backend/.venv/
+**/__pycache__/
+*.pyc
+**/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+backend/uploads/
+backend/scratch_*.py

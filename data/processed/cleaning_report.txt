@@ -1,0 +1,193 @@
+ROUTEWISE PLACE DATA CLEANING REPORT
+======================================
+Input features: 2708
+Cleaned named places: 2326
+Unnamed places held for review: 382
+Invalid records: 0
+Duplicate source IDs skipped: 0
+
+Named places by primary category:
+- restaurant: 923
+- place_of_worship: 517
+- park: 371
+- cafe: 358
+- artwork: 40
+- historic_site: 39
+- garden: 39
+- attraction: 15
+- museum: 13
+- theme_park: 5
+- viewpoint: 5
+- arts_centre: 1
+
+Repeated names (review candidates, not automatically removed):
+- 11 east street cafe: 2
+- aditya pure veg.: 2
+- aga khan palace: 2
+- akshay: 2
+- alice garden: 2
+- amruteshwar mandir: 2
+- anna idli: 2
+- atithi: 2
+- ayyappa temple: 3
+- bal shivaji mitra mandal: 2
+- barbeque nation: 5
+- barista lavazza: 2
+- bhairavnath mandir: 4
+- bhairavnath temple: 3
+- blue tokai coffee roasters: 3
+- botanical garden: 2
+- brew culture: 2
+- cafe buddy's espresso: 2
+- cafe coffee day: 17
+- cafe durga: 10
+- cafe grand: 2
+- cafe peter: 6
+- café coffee day: 3
+- cake carnivel: 2
+- cake story desserts: 2
+- chai katta: 2
+- chai sutta bar: 2
+- champaran handi junction: 2
+- chatrapati shivaji maharaj: 2
+- chhatrapati shivaji garden: 2
+- chhatrapati shivaji maharaj statue: 6
+- chhatrapati shivaji maharaj udyan: 2
+- children park: 2
+- china grill: 2
+- chinchechi talim: 2
+- crazy cheesy cafe: 2
+- ct lawns: 3
+- dakshin mukhi maruti mandir: 2
+- darshan: 2
+- datta mandir: 9
+- dr. babasaheb ambedkar statue: 2
+- durga cafe: 7
+- durga mata mandir: 3
+- eatsome: 2
+- flechazo: 2
+- ganesh bhel: 2
+- ganesh mandir: 7
+- ganesh temple: 8
+- ganpati mandir: 7
+- ganpati temple: 4
+- garden: 2
+- german bakery: 2
+- green park: 2
+- hansraj anand garden: 2
+- hanuman mandir: 10
+- hanuman temple: 3
+- hotel bhairavee: 2
+- irani cafe: 5
+- ishaan pure veg: 2
+- iskcon temple: 2
+- it's street coffee: 2
+- jogeshwari misal: 2
+- kailasdham temple: 2
+- kalyan bhel: 2
+- kanifnath mandir: 2
+- kannu ki chai: 2
+- kareem's: 2
+- khandoba mandir: 3
+- kiosk kaffee: 2
+- kobe sizzlers: 2
+- kwality: 2
+- lakerya maruti: 2
+- lakshmishwar mandir: 2
+- lalit mahal: 2
+- le plaisir: 2
+- lonkar: 6
+- lumbini garden: 2
+- madar chala masjid: 2
+- madar teresa garden: 2
+- madhuvanti gardan: 2
+- mahadev mandir: 2
+- makkah masjid: 2
+- mandir: 3
+- marrakesh: 3
+- maruti mandir: 5
+- maruti temple: 3
+- mayur misal: 2
+- midori park: 2
+- momo panda: 2
+- multi spice: 2
+- naadbrahma idli: 2
+- nana nani park: 9
+- narsimha temple: 2
+- neha cafe: 2
+- nehru park: 2
+- one o eight: 2
+- padmavati devi mandir: 2
+- padmavati mandir: 2
+- park: 9
+- parvati: 3
+- pcmc park: 4
+- pizza hut: 16
+- pizzaexpress: 2
+- pmc garden: 2
+- pocket cafe: 2
+- poona food truck: 3
+- prem's: 2
+- premacha chaha: 2
+- rajwadi gaurav: 2
+- rangla punjab: 3
+- reddy's biryani zone: 2
+- relax: 2
+- relax pav bhaji: 2
+- rolls mania: 3
+- rukmini vitthal mandir: 2
+- sachhai mata mandir: 2
+- saffron: 3
+- sai baba mandir: 4
+- sai baba temple: 2
+- sai mandir: 4
+- sai shree: 2
+- sarang society gardan: 2
+- saudagar: 2
+- shani mandir: 3
+- shaniwar wada: 2
+- shantinagar sarvajinik mitre mandal: 2
+- shiv mandir: 2
+- shiv sagar: 2
+- shivaji park: 2
+- shree datta mandir: 2
+- shree trishunda ganpati mandir: 2
+- shri gajanan maharaj mandir: 2
+- shri ram mandir: 2
+- sigdi: 2
+- signature: 2
+- sinhagad fort: 2
+- someshwar mandir: 2
+- starbucks: 11
+- street coffee: 3
+- sudamache pohe: 2
+- swami samarth mandir: 3
+- swami samarth temple: 2
+- taaareef: 2
+- tales and spirits: 2
+- tandoor point: 2
+- taste of indore: 2
+- the cartoon cafe: 2
+- the chickster: 2
+- the chinese wok: 2
+- third wave coffee: 4
+- third wave coffee roasters: 2
+- tim hortons: 2
+- tukai mata mandir: 2
+- tulja bhavani temple: 2
+- up south: 2
+- vedant hotel: 2
+- vishweshwar mandir: 3
+- vitthal mandir: 2
+- vitthal temple: 2
+- wadeshwar: 4
+- wagheshwar temple: 2
+- yolkshire: 2
+- गणपती देऊळ: 2
+- गणपती मंदिर: 2
+- छत्रपती शिवाजी महाराज: 2
+- दत्त मंदिर: 2
+
+Unnamed records are held in memory for review: 382
+No source records were modified.
+Original OSM tags are retained for provenance and later enrichment.
